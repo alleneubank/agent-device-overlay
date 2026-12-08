@@ -8,9 +8,8 @@ Add the flake as an input that follows the consuming repository's `nixpkgs`, the
 `agent-device-overlay.overlays.default` when importing packages. The CLI can then be added to a
 development shell as `pkgs.agent-device`.
 
-The locked graph replaces the nested HTTP client inherited through `@limrun/api` with the
-non-vulnerable release already used directly by agent-device. The agent-device package itself
-remains unchanged.
+agent-device ships its dependencies bundled, so the locked graph holds that one package. The
+agent-device package itself remains unchanged.
 
 The package build verifies the installed CLI version and the `help workflow` surface. Run
 `nix flake check` to execute those checks.

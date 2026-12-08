@@ -32,7 +32,7 @@
               ];
           };
 
-          npmDepsHash = "sha256-pzyLhC7kAlOuF2drOGsf7iHTnxwPvbY9V/pgzjo768A=";
+          npmDepsHash = "sha256-mPU4bwuEAXhCPi6oLe/yTKIJoo8WP4aN+fVHrU+fuGY=";
           nodejs = pkgs.nodejs_22;
           dontNpmBuild = true;
           nativeBuildInputs = [pkgs.makeWrapper];
